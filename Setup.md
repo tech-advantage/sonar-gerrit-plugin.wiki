@@ -1,12 +1,13 @@
 Installation
 ------------
 
-There is a build package available here: [sonar-gerrit-plugin-2.0-rc1.jar](https://github.com/tech-advantage/sonar-gerrit-plugin/releases/download/2.0-rc1/sonar-gerrit-plugin-2.0-rc1.jar).
-Or you can build it for yourself. Clone this repository, package it and put a package to your sonar plugins directory.
+There is a pre-built package available here: [sonar-gerrit-plugin](https://github.com/tech-advantage/sonar-gerrit-plugin/releases).
+Or you can build it for yourself.  
+Clone this repository, package it and put the package to your sonar plugins directory.
 
 ```bash
 mvn clean package
-cp target/sonar-gerrit-plugin-2.0.jar $SONAR_DIR/extensions/plugins
+cp target/sonar-gerrit-plugin-2.0.0.jar $SONAR_DIR/extensions/plugins
 $SONAR_DIR/bin/your-architecture-here/sonar.sh restart
 ```
 
