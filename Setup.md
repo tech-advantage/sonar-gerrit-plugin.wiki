@@ -14,7 +14,7 @@ $SONAR_DIR/bin/your-architecture-here/sonar.sh restart
 Configure Jenkins
 -----------------
 
-This plugin is intended to use with Gerrit Trigger plugin: https://wiki.jenkins-ci.org/display/JENKINS/Gerrit+Trigger on a Jenkins server.
+This plugin is intended to be used with Gerrit Trigger plugin: https://wiki.jenkins-ci.org/display/JENKINS/Gerrit+Trigger on a Jenkins server.
 Then you should set up Sonar plugin in Jenkins.  
 Log in as admin, Manage Jenkins - Configure System - Sonar - Advanced… - Additional properties: add and adjust your settings:
 ```
