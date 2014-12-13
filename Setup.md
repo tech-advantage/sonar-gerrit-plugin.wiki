@@ -7,7 +7,7 @@ Clone this repository, package it and put the package to your sonar plugins dire
 
 ```bash
 mvn clean package
-cp target/sonar-gerrit-plugin-2.0.1.jar $SONAR_DIR/extensions/plugins
+cp target/sonar-gerrit-plugin-2.1.0.jar $SONAR_DIR/extensions/plugins
 $SONAR_DIR/bin/your-architecture-here/sonar.sh restart
 ```
 
