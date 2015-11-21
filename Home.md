@@ -13,6 +13,6 @@ As SonarQube™ analysis starts, triggered by your Jenkins installation, plugin 
 When analysis is finished, the plugin connects back to Gerrit again and publish violations and alerts as patchset comments.  
 Depending on the threshold, plugin votes -1/+1 so submit can be blocked based on your Gerrit settings.
 
-* [Direct download](https://github.com/tech-advantage/sonar-gerrit-plugin/releases/download/v2.2.1/sonar-gerrit-plugin-2.2.1.jar)
+* [Direct download](https://github.com/tech-advantage/sonar-gerrit-plugin/releases/download/v2.2.2/sonar-gerrit-plugin-2.2.2.jar)
 * [[Setup]]
 * [[Troubleshooting]]
