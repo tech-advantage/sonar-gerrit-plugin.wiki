@@ -7,7 +7,7 @@ Clone this repository, package it and put the package to your sonar plugins dire
 
 ```bash
 mvn clean package
-cp target/sonar-gerrit-plugin-2.2.1.jar $SONAR_DIR/extensions/plugins
+cp target/sonar-gerrit-plugin-2.2.2.jar $SONAR_DIR/extensions/plugins
 $SONAR_DIR/bin/your-architecture-here/sonar.sh restart
 ```
 
@@ -18,7 +18,11 @@ This plugin is intended to be used with Gerrit Trigger plugin: https://wiki.jenk
 Then you should set up Sonar plugin in Jenkins.  
 Log in as admin, Manage Jenkins - Configure System - Sonar - Advanced… - Additional properties: add and adjust your settings:
 ```
--DGERRIT_SCHEME=http -DGERRIT_HTTP_PORT=8080 -DGERRIT_HTTP_USERNAME=sonar -DGERRIT_HTTP_PASSWORD=sonar_password
+-DGERRIT_SCHEME=http -DGERRIT_PORT=8080 -DGERRIT_USERNAME=sonar -DGERRIT_PASSWORD=sonar_password
+```
+or
+```
+-DGERRIT_SCHEME=ssh -DGERRIT_PORT=29418 -DGERRIT_USERNAME=sonar -DGERRIT_PASSWORD=ssh_passphrase -DGERRIT_SSH_KEY_PATH=/path/to/user/.ssh/private.key
 ```
 
 Last step is to add Post-Build action - SonarQube™ to every Jenkin's job you want to.
@@ -26,7 +30,9 @@ Last step is to add Post-Build action - SonarQube™ to every Jenkin's job you w
 Configure Gerrit
 ----------------
 
-You need to be able to connect to Gerrit with a valid username and password through HTTP or HTTPS. User can be part of the Non-Interactive Users group.
+You need to be able to connect to Gerrit with a valid username and password through HTTP or HTTPS.
+You can also use SSH with a valid username and SSH key pair.
+User can be part of the Non-Interactive Users group.
 Plugin vote on Code-Review label. To vote on another label, add a new label on Gerrit and change the plugin settings
 
 ```
