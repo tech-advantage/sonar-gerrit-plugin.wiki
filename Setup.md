@@ -25,6 +25,8 @@ or
 -DGERRIT_SCHEME=ssh -DGERRIT_PORT=29418 -DGERRIT_USERNAME=sonar -DGERRIT_PASSWORD=ssh_passphrase -DGERRIT_SSH_KEY_PATH=/path/to/user/.ssh/private.key
 ```
 
+**NOTE : Gerrit v2.11+ is required to use SSH for posting reviews**
+
 Last step is to add Post-Build action - SonarQube™ to every Jenkin's job you want to.
 
 Configure Gerrit
