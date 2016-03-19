@@ -14,3 +14,5 @@ A : SonarQube 5.1 dropped the execution of the PostJob part of plugins in previe
 * _**Q : I'm seeing ```[GERRIT PLUGIN] changeId or revisionId is empty. Not called from Gerrit ? Soft-disabling myself.``` in the log. What is wrong ?**_  
 A : The sonar-gerrit-plugin is installed on your SonarQube server and enabled, either globally or locally to the project. For the run you consider, it looks like the SonarQube analysis has not been triggered by the CI plugin. To avoid your job ending in ERROR state, the plugin gently disable itself for this run. If your project will never be triggered by a gerrit-aware CI tool, consider disabling the gerrit-sonar-plugin at the project level.
 
+* _**Q : My project does not follow Maven layout requirement and it contains a ```src``` directory. File matching fails**_  
+A : We are trying to find a workaround for this issue. sonar-gerrit-plugin was design mostly for Java Maven projects. You can follow issue #37 for more information.
